@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evoluções do Eevee - Guia Completo</title>
+    <link rel="stylesheet" href="estilo-eevee.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: url('https://www.videogameschronicle.com/files/2022/11/eeveelutions.jpg') center/cover fixed;
+            min-height: 100vh;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-image {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        .logo-image:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+        .hero {
+            margin-top: 80px;
+            padding: 6rem 0;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(10px);
+            position: relative;
+            min-height: 100vh;
+        }
+        .eevee-showcase {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 4rem 0;
+        }
+        .hero-image {
+            width: 300px;
+            height: 300px;
+            filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.3));
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo"><img src="https://img.elo7.com.br/product/685x685/4F28397/kit-so-um-bolinho-pokemon-decoracao-festa-offset-festa-barata.jpg" alt="Bolinho Pokémon" class="logo-image"> Eevee Evolutions</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#evolucoes">Evoluções</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="container">
+                <div class="eevee-showcase">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png" 
+                         alt="Eevee" class="hero-image">
+                    <div class="showcase-info">
+                        <h2>Eevee: O Pokémon da Evolução</h2>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-number">8</span>
+                                <span class="stat-label">Evoluções</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">133</span>
+                                <span class="stat-label">Número Pokédex</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">Normal</span>
+                                <span class="stat-label">Tipo Original</span>
+                            </div>
+                        </div>
+                        <div class="about-text">
+                            <p>Eevee é um Pokémon único conhecido por sua capacidade de evoluir para diferentes formas dependendo das condições. Com DNA instável, ele pode se adaptar a diversos ambientes e situações, resultando em evoluções de tipos variados.</p>
+                            <p>Cada evolução mantém características fofas do Eevee original, mas ganha poderes e habilidades especiais correspondentes ao seu novo tipo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="evolucoes" class="evolutions">
+            <div class="container">
+                <h2>Todas as Evoluções do Eevee</h2>
+                <div class="evolutions-list">
+                    
+                    <!-- Vaporeon -->
+                    <div class="evolution-item" data-type="water">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png" 
+                                 alt="Vaporeon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Vaporeon</h3>
+                                <span class="type-badge water">Água</span>
+                                <span class="pokedex-number">#134</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Use uma <strong>Pedra da Água</strong> no Eevee. Disponível em várias lojas Pokémon e encontrada em áreas aquáticas.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Vaporeon é mestre da água, capaz de controlar moléculas e se transformar em líquido. Seu corpo é perfeitamente adaptado para vida aquática, com brânquias ocultas e pele que respira debaixo d'água.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Water Absorb:</strong> Absorve ataques de água e restaura HP</li>
+                                    <li><strong>Hydration:</strong> Cura status debaixo da chuva (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">130</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">60</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">110</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">95</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">65</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Hydro Pump - Super ataque de água</li>
+                                    <li>Surf - Movimento de água poderoso</li>
+                                    <li>Ice Beam - Ataque de gelo para cobertura</li>
+                                    <li>Aqua Ring - Regeneração contínua</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Jolteon -->
+                    <div class="evolution-item" data-type="electric">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png" 
+                                 alt="Jolteon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Jolteon</h3>
+                                <span class="type-badge electric">Elétrico</span>
+                                <span class="pokedex-number">#135</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Use uma <strong>Pedra do Trovão</strong> no Eevee. Encontrada em lojas Pokémon e áreas com tempestades elétricas.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Jolteon é o Pokémon mais rápido entre as evoluções de Eevee. Seus pelos espinhosos geram eletricidade estática e pode produzir até 10.000 volts. Extremamente nervoso e ágil.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Volt Absorb:</strong> Absorve ataques elétricos e restaura HP</li>
+                                    <li><strong>Quick Feet:</strong> Aumenta velocidade com status negativo (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">60</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">110</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">95</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">130</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Thunder - Super ataque elétrico</li>
+                                    <li>Thunderbolt - Ataque elétrico confiável</li>
+                                    <li>Shadow Ball - Cobertura contra fantasmas</li>
+                                    <li>Charge Beam - Aumenta Sp. Atk</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flareon -->
+                    <div class="evolution-item" data-type="fire">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png" 
+                                 alt="Flareon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Flareon</h3>
+                                <span class="type-badge fire">Fogo</span>
+                                <span class="pokedex-number">#136</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Use uma <strong>Pedra do Fogo</strong> no Eevee. Disponível em lojas Pokémon e encontrada em áreas vulcânicas.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Flareon tem um corpo extremamente quente, podendo atingir até 1.700°C. Armazena calor em sua pelagem e libera explosões de fogo. Possui a maior temperatura corporal entre os Pokémon.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Flash Fire:</strong> Absorve ataques de fogo e aumenta poder</li>
+                                    <li><strong>Guts:</strong> Aumenta ataque com status negativo (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">130</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">60</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">95</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">110</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">65</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Fire Blast - Super ataque de fogo</li>
+                                    <li>Flamethrower - Ataque de fogo confiável</li>
+                                    <li>Overheat - Máximo poder mas reduz Sp. Atk</li>
+                                    <li>Will-O-Wisp - Queima o oponente</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Espeon -->
+                    <div class="evolution-item" data-type="psychic">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png" 
+                                 alt="Espeon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Espeon</h3>
+                                <span class="type-badge psychic">Psíquico</span>
+                                <span class="pokedex-number">#196</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Aumente a <strong>amizade</strong> do Eevee durante o <strong>dia</strong> e suba de nível. Amizade pode ser aumentada com batalhas, itens e caminhadas.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Espeon desenvolveu poderes psíquicos avançados. Seu pelo fino é sensível a mudanças climáticas, permitindo prever o futuro. Os olhos brilham quando usa poder psíquico.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Synchronize:</strong> Transfere status para o oponente</li>
+                                    <li><strong>Magic Bounce:</strong> Reflete status changes (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">60</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">130</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">95</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">110</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Psychic - Super ataque psíquico</li>
+                                    <li>Psyshock - Ataque psíquico físico</li>
+                                    <li>Calm Mind - Aumenta Sp. Atk e Sp. Def</li>
+                                    <li>Future Sight - Ataque futuro</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Umbreon -->
+                    <div class="evolution-item" data-type="dark">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png" 
+                                 alt="Umbreon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Umbreon</h3>
+                                <span class="type-badge dark">Noturno</span>
+                                <span class="pokedex-number">#197</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Aumente a <strong>amizade</strong> do Eevee durante a <strong>noite</strong> e suba de nível. Evolui apenas em horários noturnos do jogo.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Umbreon é ativo durante a noite. Seus anéis brilhantes emitem energia que intimida predadores. Quando ameaçado, secreta suor tóxico e usa a escuridão como camuflagem.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Synchronize:</strong> Transfere status para o oponente</li>
+                                    <li><strong>Inner Focus:</strong> Não flinch (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">95</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">110</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">60</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">130</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">65</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Dark Pulse - Super ataque noturno</li>
+                                    <li>Foul Play - Usa ataque do oponente</li>
+                                    <li>Moonlight - Regenera HP</li>
+                                    <li>Wish - Cura no próximo turno</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leafeon -->
+                    <div class="evolution-item" data-type="grass">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png" 
+                                 alt="Leafeon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Leafeon</h3>
+                                <span class="type-badge grass">Planta</span>
+                                <span class="pokedex-number">#470</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Suba de nível perto de uma <strong>Pedra Musgo</strong> em jogos como Diamond/Pearl/Platinum. Em outros jogos, use Leaf Stone.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Leafeon realiza fotossíntese como plantas. Suas folhas são afiadas como lâminas e pode purificar o ar. Vive em florestas e é calmo e gentil por natureza.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Leaf Guard:</strong> Previne status em tempo bom</li>
+                                    <li><strong>Chlorophyll:</strong> Dobra velocidade no sol (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">110</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">130</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">60</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">95</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Leaf Blade - Ataque de planta poderoso</li>
+                                    <li>Energy Ball - Ataque especial de planta</li>
+                                    <li>Swords Dance - Aumenta ataque drasticamente</li>
+                                    <li>Synthesis - Regenera HP</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Glaceon -->
+                    <div class="evolution-item" data-type="ice">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png" 
+                                 alt="Glaceon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Glaceon</h3>
+                                <span class="type-badge ice">Gelo</span>
+                                <span class="pokedex-number">#471</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Suba de nível perto de uma <strong>Pedra Gelo</strong> em jogos como Diamond/Pearl/Platinum. Em outros jogos, use Ice Stone.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Glaceon controla sua temperatura corporal e pode congelar o ar ao seu redor. Cria cristais de gelo instantaneamente e respira ar frio. Vive em áreas montanhosas geladas.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Snow Cloak:</strong> Aumenta evasão na neve</li>
+                                    <li><strong>Ice Body:</strong> Recupera HP no granizo (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">60</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">110</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">130</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">95</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">65</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Blizzard - Super ataque de gelo</li>
+                                    <li>Ice Beam - Ataque de gelo confiável</li>
+                                    <li>Frost Breath - Ataque crítico garantido</li>
+                                    <li>Hail - Cria tempestade de granizo</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sylveon -->
+                    <div class="evolution-item" data-type="fairy">
+                        <div class="evolution-header">
+                            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png" 
+                                 alt="Sylveon" class="evolution-image">
+                            <div class="evolution-info">
+                                <h3>Sylveon</h3>
+                                <span class="type-badge fairy">Fada</span>
+                                <span class="pokedex-number">#700</span>
+                            </div>
+                        </div>
+                        <div class="evolution-details">
+                            <div class="detail-section">
+                                <h4>Método de Evolução</h4>
+                                <p>Aumente a <strong>amizade</strong> do Eevee e aprenda um movimento do tipo <strong>Fada</strong> (como Baby-Doll Eyes), então suba de nível. Disponível a partir da 6ª geração.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Características</h4>
+                                <p>Sylveon usa suas fitas decorativas para acalmar oponentes. Converte energia carinhosa em poder de luta. É afetuoso e protetor com seu treinador, envolvendo-o com suas fitas.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Habilidades Especiais</h4>
+                                <ul>
+                                    <li><strong>Cute Charm:</strong> Pode causar infatuação no contato</li>
+                                    <li><strong>Pixilate:</strong> Normal se torna Fada e aumenta poder (habilidade oculta)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Estatísticas Base</h4>
+                                <div class="stats-grid">
+                                    <div class="stat-item"><span class="stat-name">HP:</span><span class="stat-value">95</span></div>
+                                    <div class="stat-item"><span class="stat-name">Ataque:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Defesa:</span><span class="stat-value">65</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Atk:</span><span class="stat-value">110</span></div>
+                                    <div class="stat-item"><span class="stat-name">Sp. Def:</span><span class="stat-value">130</span></div>
+                                    <div class="stat-item"><span class="stat-name">Velocidade:</span><span class="stat-value">60</span></div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4>Movimentos Poderosos</h4>
+                                <ul>
+                                    <li>Moonblast - Super ataque de fada</li>
+                                    <li>Dazzling Gleam - Ataque de fada em área</li>
+                                    <li>Draining Kiss - Ataque que recupera HP</li>
+                                    <li>Calm Mind - Aumenta Sp. Atk e Sp. Def</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery">
+            <div class="container">
+                <h2>Galeria Completa</h2>
+                <div class="gallery-grid">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png" alt="Eevee">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png" alt="Vaporeon">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/135.png" alt="Jolteon">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png" alt="Flareon">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png" alt="Espeon">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png" alt="Umbreon">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/470.png" alt="Leafeon">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png" alt="Glaceon">
+                    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png" alt="Sylveon">
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 Eevee Evolutions Guide. Feito com ❤️ para fãs de Pokémon!</p>
+            </div>
+        </footer>
+
+    <script src="script-eevee.js"></script>
+</body>
+</html>
